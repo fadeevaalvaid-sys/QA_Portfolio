@@ -6,14 +6,14 @@
 ### Web testing — Яндекс Самокат
 Тестирование веб-приложения: функциональность оформления заказа, валидация полей, отображение статуса заказа и интерфейса.
 
-[Репозиторий проекта](git@github.com:fadeevaalvaid-sys/Yandex_Samokat.git)
+[Репозиторий проекта](https://github.com/fadeevaalvaid-sys/Yandex_Samokat.git)
 
 ### API testing — Яндекс Прилавок
 Функциональное тестирование API: наборы продуктов, корзина и расчёт доставки.
 
-[Репозиторий проекта](git@github.com:fadeevaalvaid-sys/API_Yandex_Prilavok.git)
+[Репозиторий проекта](https://github.com/fadeevaalvaid-sys/API_Yandex_Prilavok.git)
 
 ### Mobile testing — Яндекс Метро
 Функциональное и регрессионное тестирование мобильного приложения на эмуляторе Android.
 
-[Репозиторий проекта](git@github.com:fadeevaalvaid-sys/Yandex_Metro.git)
+[Репозиторий проекта](https://github.com/fadeevaalvaid-sys/Yandex_Metro.git)
